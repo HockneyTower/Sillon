@@ -1,0 +1,69 @@
+{
+  "name": "sillon",
+  "productName": "Sillon",
+  "version": "1.0.0",
+  "description": "Unofficial Qobuz desktop client for Linux: system tray, MPRIS, sleep timer",
+  "author": "Hockney",
+  "license": "MIT",
+  "homepage": "https://github.com/HockneyTower/sillon",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HockneyTower/sillon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HockneyTower/sillon/issues"
+  },
+  "main": "src/main/main.js",
+  "desktopName": "sillon.desktop",
+  "scripts": {
+    "start": "electron .",
+    "licenses": "node scripts/licenses.js",
+    "prestart": "npm run licenses",
+    "predist": "npm run licenses",
+    "dist": "electron-builder --linux --publish never",
+    "prerelease": "npm run licenses",
+    "release": "electron-builder --linux --publish always"
+  },
+  "dependencies": {
+    "@jellybrick/mpris-service": "^2.2.4",
+    "electron-updater": "^6.8.0"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "io.github.hockneytower.sillon",
+    "directories": {
+      "buildResources": "assets"
+    },
+    "files": [
+      "src/**/*",
+      "assets/icon.png"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Audio",
+      "icon": "icon.png",
+      "syncDesktopName": true
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "HockneyTower",
+      "repo": "sillon",
+      "releaseType": "release"
+    },
+    "extraResources": [
+      {
+        "from": "build/THIRD_PARTY_LICENSES.txt",
+        "to": "THIRD_PARTY_LICENSES.txt"
+      },
+      {
+        "from": "LICENSE",
+        "to": "LICENSE.sillon.txt"
+      }
+    ]
+  }
+}

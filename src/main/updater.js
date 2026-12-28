@@ -43,9 +43,11 @@ function setup({ getWindow: gw, onProgress }) {
   });
 
   autoUpdater.on('error', (err) => {
+    console.error('[updater]', err);
     if (!manualCheck) return; // stay silent for the automatic check at launch
     manualCheck = false;
-    box({ type: 'warning', title: i18n.t.checkErrTitle, message: String(err) });
+    const firstLine = String((err && err.message) || err).split('\n')[0].slice(0, 200);
+    box({ type: 'warning', title: i18n.t.checkErrTitle, message: i18n.t.checkErrTitle, detail: firstLine });
   });
 
   autoUpdater.checkForUpdates().catch(() => {});

@@ -41,7 +41,7 @@ Credits for things made by real people are at the bottom.
 ## Compatibility
 
 - **Architecture:** x86_64 only
-- **Tested on:** _TODO: distribution and desktop environment_
+- **Tested on:** Fedora 45 KDE
 
 ## Install
 

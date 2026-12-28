@@ -36,7 +36,10 @@ I'm not a good dev myself, but if you want to improve **Sillon** in any way, fee
 
 This README was partly written with AI, notably the install and development sections, because they're basically boilerplate. It was all done with a mix of Mistral and Claude Sonnet, for the curious.
 
-Credits for things made by real people are at the bottom.
+**Credits** for things made by real people are at the bottom.
+
+Sillon is the french word for the grooves in a vinyl. It's pronounced see-yohn (rhymes loosely with "see-yawn", but with a nasal "o" sound at the end—don't pronounce the final "n", and keep the "ll" silent like a "y").
+
 
 ## Compatibility
 

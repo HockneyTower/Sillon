@@ -5,9 +5,11 @@ Unofficial desktop client for [Qobuz](https://www.qobuz.com) on Linux.
 ## Screenshots
 
 Main window:
+
 ![Main window](assets/screenshots/window.png)
 
 Tray menu:
+
 ![Tray menu](assets/screenshots/tray.png)
 
 

@@ -1,61 +1,84 @@
 # Sillon
 
-**AI Disclosure** : This piece of software was vibecoded, it was a personal "project" (don't know if it is worthy of being called a project). With the end of a famous Qobuz client built in rust, i didn't find any decent alternative that matched some of my requirement so i vibecoded a decent one. I'm not really into ai slop, but it is really basic and do the job. it will probably go unmainted as soon as i find a good alternative, but i'll mention it here. 
-
-I'm not a good dev myself but if you want to improve **Sillon** in anyway possible you can PR, it will probably be slow but i'll do my best to match your effort.
-
-The readme was partially done with AI notably on the install section and dev section cause it's basically boiler plate. And use gear lever it's easier.
-
-It was done with a mix of mistral and claude sonnet for the curious people.
-
-Credits for things done by real people are at the bottom of the readme. 
-
-# What is it ?
-
 Unofficial desktop client for [Qobuz](https://www.qobuz.com) on Linux.
-A really basic Electron wrapper built around the official web player (`play.qobuz.com`) that adds some decent QOL improvements like:
+
+<!-- Screenshots: put your images in assets/screenshots/, then remove this comment's opening and closing lines.
+
+## Screenshots
+
+![Main window](assets/screenshots/window.png)
+![Tray menu](assets/screenshots/tray.png)
+
+-->
+
+## What is it?
+
+A really basic Electron wrapper built around the official web player (`play.qobuz.com`) that adds some decent quality-of-life improvements, like:
 
 - **System tray** with playback controls
 - **MPRIS** integration
-- **Sleep timer** : pause playback after any number of minutes (it's really basic and only allow for minutes but i don't use the function so if you want to improve you're free to do so !)
+- **Sleep timer**: pause playback after any number of minutes (it's really basic and only allows minutes, but I don't use this feature, so if you want to improve it you're free to do so!)
 - Optional **track change notifications** and **keep awake while playing**
 - **Launch at login**, minimized to the tray
 - Remembers window size, position and maximized state
 - Offline page with automatic retry
-- English and French UI (you can contribute too if you want to add your language)
+- English and French UI (contributions for other languages are welcome)
 
-> Sillon is not affiliated with or endorsed by Qobuz. It only loads the official web player : you need your own Qobuz subscription, and Qobuz keeps receiving the usual telemetry like playback data from its own player.
+> Sillon is not affiliated with or endorsed by Qobuz. It only loads the official web player: you need your own Qobuz subscription, and Qobuz keeps receiving the usual telemetry, like playback data, from its own player.
+
+## About this project
+
+**AI Disclosure**: This piece of software was vibecoded. It's a personal "project" (I don't know if it's even worthy of being called a project). After a well-known Qobuz client built in Rust was discontinued, I couldn't find any decent alternative that matched some of my requirements, so I vibecoded a decent one. I'm not really into AI slop, but it's really basic and does the job. It will probably go unmaintained as soon as I find a good alternative, but I'll mention it here if that happens.
+
+I'm not a good dev myself, but if you want to improve **Sillon** in any way, feel free to open a PR. I'll probably be slow, but I'll do my best to match your effort.
+
+This README was partly written with AI, notably the install and development sections, because they're basically boilerplate. It was all done with a mix of Mistral and Claude Sonnet, for the curious.
+
+Credits for things made by real people are at the bottom.
+
+## Compatibility
+
+- **Architecture:** x86_64 only
+- **Tested on:** _TODO: distribution and desktop environment_
 
 ## Install
 
-Download the latest `.AppImage` from the [Releases](../../releases) page, make it executable and run it :
+Download the latest `.AppImage` from the [Releases](../../releases) page, make it executable and run it:
 
 ```bash
 chmod +x Sillon-*.AppImage
 ./Sillon-*.AppImage
 ```
 
-[Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) can integrate the AppImage in your application menu.
+[Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) can integrate the AppImage into your application menu. I recommend it, it's easier.
 Updates are checked at launch (and from the tray menu).
 
 ### Tray options
 
 By default, closing the window keeps Sillon running in the tray. On desktops without tray support (e.g. stock GNOME), untick **Close to tray instead of quitting** in the tray menu so that closing the window quits the app.
 
-Start minimized manually with `Sillon.AppImage --hidden`.
+To start minimized manually:
+
+```bash
+./Sillon-*.AppImage --hidden
+```
+
+## Bugs
+
+Found a bug? Open an [issue](../../issues).
 
 ## Development
 
 Requires Node.js 22.12 or newer.
 
-Download the repo then ->
+Clone the repository, then:
 
 ```bash
 npm install
 npm start
 ```
 
-Build an AppImage locally (output in `dist/`) :
+Build an AppImage locally (output in `dist/`):
 
 ```bash
 npm run dist

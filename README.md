@@ -2,14 +2,11 @@
 
 Unofficial desktop client for [Qobuz](https://www.qobuz.com) on Linux.
 
-<!-- Screenshots: put your images in assets/screenshots/, then remove this comment's opening and closing lines.
-
 ## Screenshots
 
 ![Main window](assets/screenshots/window.png)
 ![Tray menu](assets/screenshots/tray.png)
 
--->
 
 ## What is it?
 
